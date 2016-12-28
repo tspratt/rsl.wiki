@@ -14,25 +14,22 @@ This is a private application, available only by invitation of an existing user 
 * You can also opt to "Open previous view on start". This will by bypass the login completely and will go to the last view you were on.
 
 ###Schedule###
-A vertical calendar showing who will be at the lake and when.
-[[More details|booking-schedule]]
+_[[(details)|booking-schedule]]_ A vertical calendar showing who will be at the lake and when.
 
 ###Book###
-Let us know when you will be at the lake. It is as easy as three taps. Request a room for guests.
-[[More details|book]]
+_[[(details)|book)]]_ Let us know when you will be at the lake. It is as easy as three taps. Request a room for guests.
 
 ###Chat###
-Instant chat, saved and searchable messages
-[[More details|chat]]
+_[[(details)|chat]]_ Instant chat, saved and searchable messages.
 
 ###Links###
-Links launch in separate tab. LRA, GPC, house documents, etc. Add any links you want
-[[More details|links]]
+_[[(details)|links]]_ Links launch in separate tab. LRA, GPC, house documents, etc. Add any links you want
 
 ###Persons###
-Add or edit people
-[[More details|persons]]
+_[[(details)|persons]]_ Add or edit people.
 
 ###List###
-Boring tabular list of bookings
-[[More details|links]]
+_[[(details)|links]]_ Boring tabular list of bookings.
+
+###Other##
+_[[(details)|settings]]_ The settings view
