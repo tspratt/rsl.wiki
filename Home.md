@@ -15,7 +15,7 @@ This is a private application, available only through invitation by an existing 
 * You can also opt to "Open previous view on start". This will by bypass the login completely and will go to the last view you were on.
 
 ###Schedule###
-_[[(details)|booking-schedule]]_ A vertical calendar showing who will be at the lake and when.
+[[_(details)_|booking-schedule]] A vertical calendar showing who will be at the lake and when.
 
 ###Book###
 _[[(details)|book)]]_ Let us know when you will be at the lake. It is as easy as three taps. Request a room for guests.
