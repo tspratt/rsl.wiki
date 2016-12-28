@@ -4,7 +4,7 @@ This is a private application, available only through invitation by an existing 
 * Designed for use on a phone. Tested with Iphone 5 and larger. Optimized for a Galaxy S3.
 * You must use the **Google Chrome** browser. Other browsers might work but are not supported.
 * Go to https://rslllc.herokuapp.com
-* Log in to with your first name (not case sensitive) and the temporary password I will email or text you.  
+* Log in with your first name (not case sensitive) and the temporary password I will email or text you.  
 * Tap your name in the header to open the settings view and change your password immediately, because the temporary one will stop working soon.
 
 ##Features##
