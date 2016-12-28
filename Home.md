@@ -17,3 +17,22 @@ This is a private application, available only by invitation of an existing user 
 A vertical calendar showing who will be at the lake and when.
 [[More details|booking-schedule]]
 
+###Book###
+Let us know when you will be at the lake. It is as easy as three taps. Request a room for guests.
+[[More details|book]]
+
+###Chat###
+Instant chat, saved and searchable messages
+[[More details|chat]]
+
+###Links###
+Links launch in separate tab. LRA, GPC, house documents, etc. Add any links you want
+[[More details|links]]
+
+###Persons###
+Add or edit people
+[[More details|persons]]
+
+###List###
+Boring tabular list of bookings
+[[More details|links]]
