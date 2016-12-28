@@ -1,0 +1,19 @@
+#RSL Family APP#
+This is a private application, available only by invitation of an existing user and intended to be for the benefit of family and close friends.
+
+* Designed for use on a phone. Tested with Iphone 5 and larger. Optimized for a Galaxy S3.
+* You must use the **Google Chrome** browser. Other browsers might work but are not supported.
+* Go to https://rslllc.herokuapp.com
+* Log in to with your first name (not case sensitive) and the temporary password I will email or text you.  
+* Tap your name in the header to open the settings view and change your password immediately, because the temporary one will stop working soon.
+
+##Features##
+###Log in###
+* Optional: Create a Chrome bookmark/icon on your desktop. Chrome options(...) "Add to Home screen".  It will display an "H" icon for now. I am working on getting it to display a special icon.
+* In Settings, you can choose to have the app "Remember me on this device. It will save your username and password.
+* You can also opt to "Open previous view on start". This will by bypass the login completely and will go to the last view you were on.
+
+###Schedule###
+A vertical calendar showing who will be at the lake and when.
+[[More details|booking-schedule]]
+
