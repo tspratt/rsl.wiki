@@ -1,3 +1,4 @@
+[Home](Home)
 ![](https://github.com/tspratt/rsl/blob/master/Docs/images/sched_1.PNG)
 
 1. The available rooms, with the default members initials
