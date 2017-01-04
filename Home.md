@@ -1,3 +1,4 @@
+![](https://github.com/tspratt/rsl/blob/master/public/images/rsl-logo-2.png)
 #RSL Family APP#
 This is a private application, available only through invitation by an existing user and exists for the benefit of family and close friends.
 
