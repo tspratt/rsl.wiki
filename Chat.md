@@ -1,4 +1,5 @@
-
+![](https://github.com/tspratt/rsl/blob/master/Docs/images/chat-1.PNG)
+####To send a message, just enter text and tap Send####
 * Chat is real-time if people are have the app open.
 * Messages are saved.
 * By default, messages are filtered to after the first of the previous month.
@@ -11,4 +12,4 @@
     * Message text.
     * Date, but must be sub string in YYYY-MM-DDTHH:mm format. (example: '10-06' will match October 6 dates) 
  * Message font size can be selected. Tap the +/- buttons near the bottom-left.
- * Just enter text and tap Send
+
