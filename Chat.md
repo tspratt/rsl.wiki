@@ -1,3 +1,5 @@
+[(Home)](Home)
+
 ![](https://github.com/tspratt/rsl/blob/master/Docs/images/chat-1.PNG)
 ####To send a message, just enter text and tap Send####
 * Chat is real-time if people are have the app open.
