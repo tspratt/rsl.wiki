@@ -2,6 +2,7 @@
 #RSL Family APP#
 This is a private application, available only through invitation by an existing user and exists for the benefit of family and close friends.
 
+###Getting Started###
 * Designed for use on a phone. Tested with Iphone 5 and larger. Optimized for a Galaxy S3.
 * You must use the **Google Chrome** browser. Other browsers might work but are not supported.
 * Go to https://rslllc.herokuapp.com
