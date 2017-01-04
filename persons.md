@@ -1,3 +1,5 @@
+[(Home)](Home)
+
 View Add and edit Persons.
 
 *This view is primarily for Admins (me).  You will probably not need to use this, except to add friends or guests.*
